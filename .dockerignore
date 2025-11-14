@@ -1,13 +1,10 @@
-node_modules
-npm-debug.log
-.env
-.env.local
-.env.*.local
-.git
-.gitignore
-README.md
-.dockerignore
-docker-compose.yml
-.DS_Store
-*.log
 
+node_modules
+.git
+.dockerignore
+Dockerfile
+.env
+npm-debug.log
+.vscode
+dist
+build
