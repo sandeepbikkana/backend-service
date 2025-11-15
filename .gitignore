@@ -1,7 +1,6 @@
 ############################
 # OS X
 ############################
-
 .DS_Store
 .AppleDouble
 .LSOverride
@@ -10,18 +9,14 @@ Icon
 .Trashes
 ._*
 
-
 ############################
 # Linux
 ############################
-
 *~
-
 
 ############################
 # Windows
 ############################
-
 Thumbs.db
 ehthumbs.db
 Desktop.ini
@@ -31,11 +26,9 @@ $RECYCLE.BIN/
 *.msm
 *.msp
 
-
 ############################
-# Packages
+# Packages / Archives
 ############################
-
 *.7z
 *.csv
 *.dat
@@ -51,56 +44,48 @@ $RECYCLE.BIN/
 *.dll
 *.exe
 *.o
+*.out
+*.pid
 *.seed
 *.so
 *.swo
 *.swp
 *.swn
 *.swm
-*.out
-*.pid
-
 
 ############################
-# Logs and databases
+# Logs & Databases
 ############################
-
-.tmp
 *.log
+*.tmp
 *.sql
 *.sqlite
 *.sqlite3
 
-
 ############################
-# Misc.
+# IDE / Tools
 ############################
-
-*#
-ssl
-.idea
-nbproject
-public/uploads/*
-!public/uploads/.gitkeep
+.idea/
+ssl/
+nbproject/
 .tsbuildinfo
 .eslintcache
 
 ############################
 # Node.js
 ############################
-
-lib-cov
-lcov.info
-pids
-logs
-results
-node_modules
+node_modules/
+lib-cov/
+lcov.info/
+pids/
+logs/
+results/
 .node_history
+yarn-error.log
 
 ############################
-# Package managers
+# Yarn (Berry)
 ############################
-
 .yarn/*
 !.yarn/cache
 !.yarn/unplugged
@@ -109,23 +94,27 @@ node_modules
 !.yarn/sdks
 !.yarn/versions
 .pnp.*
-yarn-error.log
 
 ############################
 # Tests
 ############################
-
-coverage
+coverage/
 
 ############################
-# Strapi
+# Strapi-Specific
 ############################
-
 .env
-license.txt
-exports
-.strapi
-dist
-build
+.strapi/
 .strapi-updater.json
 .strapi-cloud.json
+dist/
+build/
+public/uploads/*
+!public/uploads/.gitkeep
+
+############################
+# IMPORTANT:
+# Allow backend folder to be pushed
+############################
+
+!backend/**
